@@ -1,0 +1,47 @@
+/* Styles for the floating highlight popup */
+
+.highlight-saver-popup {
+  position: absolute;
+  display: none;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  padding: 8px 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  z-index: 2147483647;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  animation: highlight-saver-fade-in 0.2s ease-out;
+}
+
+@keyframes highlight-saver-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.highlight-saver-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.highlight-saver-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.highlight-saver-btn svg {
+  flex-shrink: 0;
+}
